@@ -10,7 +10,8 @@ A full example of the JSON file format used for storing appointment data can be 
       "minimumAge": 0,
       "maximumAge": 100,
       "postalCodes": ["S61 2ZA"],
-      "tags": ["cancer", "racialized"]
+      "tags": ["cancer", "racialized"],
+      "requiredTags": ["hotspot"]
     },
     "location": {
       "line1": "33 Celestial Road",
@@ -23,7 +24,7 @@ A full example of the JSON file format used for storing appointment data can be 
 ```
 
 
-Most of these fields should be self-explanatory. In `requirements`, `postalCodes` corresponds to the postal codes in which the appointment is applicable to. An empty list means all codes. `tags` are a list of special eligibility conditions. 
+Most of these fields should be self-explanatory. In `requirements`, `postalCodes` corresponds to the postal codes in which the appointment is applicable to. An empty list means all codes. `tags` are a list of special eligibility conditions; requiredTags are conditions that *must* be fulfilled to receive an appointment.
 
 Optional fields are `tags` and `line2` - you can supply an empty list and string for them, respectively. 
 These 2 letter codes correspond to each vaccine:
